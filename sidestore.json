@@ -17,13 +17,21 @@
       "tintColor": "#7C6FF0",
       "category": "entertainment",
       "screenshots": [],
-      "version": "1.68.0",
-      "versionDate": "2026-11-27T15:12:19Z",
-      "versionDescription": "Maya IPTV 1.68.0\n\nAméliorations\n- Android TV / Fire TV : le bandeau d'annonce (maintenance, information) se masque maintenant à la télécommande.\n- La question « Comment avez-vous connu Maya ? » n'est plus considérée comme répondue quand on la referme sans répondre.\n- L'application nous signale désormais quand un test de connexion ou une lecture échoue (le type d'erreur seulement, jamais vos identifiants ni vos liens), pour corriger en priorité les problèmes les plus fréquents.",
-      "downloadURL": "https://mayaiptv.com/dl/ios/v1.68.0?src=sidestore",
-      "size": 30595263,
+      "version": "1.69.0",
+      "versionDate": "2026-12-04T06:45:07Z",
+      "versionDescription": "Maya IPTV 1.69.0\n\nNouveautés — onglet Sport\n- Rugby : des matchs du jour plus complets et plus fiables.\n- Fiche de match : touchez un match de rugby, de MMA, de basket ou de tennis pour ouvrir sa fiche (score par période ou par set, comparaison des deux équipes ou des deux joueurs, informations sur la rencontre). Le rappel de coup d'envoi et les chaînes qui diffusent le match s'y trouvent aussi.\n- Tennis : classements ATP et WTA, drapeaux des joueurs, tour et court de chaque match, davantage de tournois couverts.\n- MMA : drapeaux et photos des combattants, lieu, diffuseur, palmarès et résultat du combat.\n- Basket : classement NBA de retour, avec le différentiel de points.\n\nAméliorations\n- Football et basket : des scores et des matchs du jour plus fiables, avec les écussons des équipes.\n- Android TV / Fire TV : tout l'onglet Sport se parcourt à la télécommande — classements, sous-onglets, et depuis une ligne de match la touche Droite donne accès au rappel et aux chaînes qui le diffusent.",
+      "downloadURL": "https://mayaiptv.com/dl/ios/v1.69.0?src=sidestore",
+      "size": 30641610,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "1.69.0",
+          "date": "2026-12-04T06:45:07Z",
+          "localizedDescription": "Maya IPTV 1.69.0\n\nNouveautés — onglet Sport\n- Rugby : des matchs du jour plus complets et plus fiables.\n- Fiche de match : touchez un match de rugby, de MMA, de basket ou de tennis pour ouvrir sa fiche (score par période ou par set, comparaison des deux équipes ou des deux joueurs, informations sur la rencontre). Le rappel de coup d'envoi et les chaînes qui diffusent le match s'y trouvent aussi.\n- Tennis : classements ATP et WTA, drapeaux des joueurs, tour et court de chaque match, davantage de tournois couverts.\n- MMA : drapeaux et photos des combattants, lieu, diffuseur, palmarès et résultat du combat.\n- Basket : classement NBA de retour, avec le différentiel de points.\n\nAméliorations\n- Football et basket : des scores et des matchs du jour plus fiables, avec les écussons des équipes.\n- Android TV / Fire TV : tout l'onglet Sport se parcourt à la télécommande — classements, sous-onglets, et depuis une ligne de match la touche Droite donne accès au rappel et aux chaînes qui le diffusent.",
+          "downloadURL": "https://mayaiptv.com/dl/ios/v1.69.0?src=sidestore",
+          "size": 30641610,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.68.0",
           "date": "2026-11-27T15:12:19Z",
@@ -94,14 +102,6 @@
           "localizedDescription": "Maya IPTV 1.65.1 — correctif du plantage au lancement sur Android TV\n\n- Corrige le plantage au démarrage de la 1.65.0 sur certaines box et TV Android 32 bits (Freebox, TV Android 11, Fire TV Stick) : le détecteur de parole des sous-titres provoquait une erreur dans la bibliothèque native au moment de son chargement. Il est désormais chargé uniquement au premier besoin, depuis un fichier, et se désactive de lui-même si l'appareil ne le supporte pas (le détecteur de base prend alors le relais).\n- Alerte d'expiration : un abonnement « illimité » n'est plus annoncé comme expiré (certains portails renvoient une date vide), et le nombre de jours restants s'affiche correctement dans la bannière. Sur TV, l'alerte reste une bannière à l'ouverture, sans notification programmée.\n- Rien d'autre ne change par rapport à la 1.65.0.",
           "downloadURL": "https://mayaiptv.com/dl/ios/v1.65.1?src=sidestore",
           "size": 30526183,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.65.0",
-          "date": "2026-10-07T17:08:42Z",
-          "localizedDescription": "Maya IPTV 1.65.0 — sous-titres qui se synchronisent seuls, aperçu des chaînes, alerte d'abonnement\n\nSous-titres\n- Synchronisation automatique : pendant la lecture, Maya écoute la bande-son, repère la parole et recale le sous-titre externe tout seul, en silence, y compris quand il dérive au fil du film (sous-titre 25 i/s sur un film 23,976). Disponible sur Android, Windows et macOS (sur Mac, une autorisation « Enregistrement audio du système » est demandée une fois : seul le son que l'app joue est analysé, rien n'est enregistré ni envoyé). Le bouton « Synchro auto » reste là pour reprendre la main après un réglage manuel.\n- Le décalage réglé est mémorisé par film ou épisode et réappliqué à la reprise.\n- La recherche OpenSubtitles met en tête les sous-titres faits pour votre fichier exact (badge « synchronisé avec votre fichier »).\n\nDirect\n- Aperçu des chaînes : survolez une chaîne à la souris (Windows, macOS) ou laissez le focus de la télécommande dessus (Android TV, Fire TV) et elle se lance dans sa vignette. Réglage « Aperçu des chaînes » dans les Paramètres.\n\nAbonnements\n- Alerte d'expiration : Maya surveille la date de fin de vos abonnements Xtream et Stalker et vous prévient 7 jours, 3 jours et la veille, avec une pastille sur la connexion et une notification sur mobile.\n\nDivers\n- « Soutenir le projet » dans les Paramètres (page Ko-fi), hors versions store. L'application est gratuite et le reste.\n- Reprise d'un film commencé sur un autre appareil : un sous-titre absent de cet appareil n'est plus signalé comme une erreur de lecture.\n- Les téléchargements sont plus volumineux (détection de parole embarquée) : environ 18 Mo de plus sur Android, 44 Mo sur macOS.",
-          "downloadURL": "https://mayaiptv.com/dl/ios/v1.65.0?src=sidestore",
-          "size": 30519602,
           "minOSVersion": "15.0"
         }
       ],
