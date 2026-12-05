@@ -20,6 +20,27 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.69.0",
+          "buildVersion": "8175",
+          "date": "2026-12-05T21:12:12Z",
+          "localizedDescription": "Maya IPTV 1.69.0\n\nNouveautés — onglet Sport\n- Rugby : des matchs du jour plus complets et plus fiables.\n- Fiche de match : touchez un match de rugby, de MMA, de basket ou de tennis pour ouvrir sa fiche (score par période ou par set, comparaison des deux équipes ou des deux joueurs, informations sur la rencontre). Le rappel de coup d'envoi et les chaînes qui diffusent le match s'y trouvent aussi.\n- Tennis : classements ATP et WTA, drapeaux des joueurs, tour et court de chaque match, davantage de tournois couverts.\n- MMA : drapeaux et photos des combattants, lieu, diffuseur, palmarès et résultat du combat.\n- Basket : classement NBA de retour, avec le différentiel de points.\n\nAméliorations\n- Football et basket : des scores et des matchs du jour plus fiables, avec les écussons des équipes.\n- Android TV / Fire TV : tout l'onglet Sport se parcourt à la télécommande — classements, sous-onglets, et depuis une ligne de match la touche Droite donne accès au rappel et aux chaînes qui le diffusent.",
+          "downloadURL": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.69.0/manifest.json",
+          "assetURLs": {
+            "manifest": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.69.0/manifest.json",
+            "signature": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.69.0/signature",
+            "435af2fc-0d58-39a8-a4b4-0730ee1b0372": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.69.0/435af2fc-0d58-39a8-a4b4-0730ee1b0372.ipa",
+            "5664bfa1-4796-3190-8d8d-2e667be80cd4": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.69.0/5664bfa1-4796-3190-8d8d-2e667be80cd4.ipa",
+            "92d75ac0-b7a7-392e-9f01-e83675ba502b": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.69.0/92d75ac0-b7a7-392e-9f01-e83675ba502b.ipa",
+            "ae59e578-4695-3bd7-b14a-c9f95f92ca1e": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.69.0/ae59e578-4695-3bd7-b14a-c9f95f92ca1e.ipa",
+            "b45ba6aa-d359-3e32-a4af-f61b24939cbc": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.69.0/b45ba6aa-d359-3e32-a4af-f61b24939cbc.ipa",
+            "b5fc0be2-7940-3d0c-bfd2-adfe92cb4d0b": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.69.0/b5fc0be2-7940-3d0c-bfd2-adfe92cb4d0b.ipa",
+            "b7df74b6-5796-358e-800b-15d982d28b5d": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.69.0/b7df74b6-5796-358e-800b-15d982d28b5d.ipa",
+            "d9e4da0b-9f51-342e-8a48-0c217bc5ee36": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.69.0/d9e4da0b-9f51-342e-8a48-0c217bc5ee36.ipa"
+          },
+          "size": 28384653,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "1.67.0",
           "buildVersion": "8173",
           "date": "2026-11-21T18:57:47Z",
