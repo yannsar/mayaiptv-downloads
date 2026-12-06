@@ -17,13 +17,21 @@
       "tintColor": "#7C6FF0",
       "category": "entertainment",
       "screenshots": [],
-      "version": "1.69.0",
-      "versionDate": "2026-12-04T06:45:07Z",
-      "versionDescription": "Maya IPTV 1.69.0\n\nNouveautés — onglet Sport\n- Rugby : des matchs du jour plus complets et plus fiables.\n- Fiche de match : touchez un match de rugby, de MMA, de basket ou de tennis pour ouvrir sa fiche (score par période ou par set, comparaison des deux équipes ou des deux joueurs, informations sur la rencontre). Le rappel de coup d'envoi et les chaînes qui diffusent le match s'y trouvent aussi.\n- Tennis : classements ATP et WTA, drapeaux des joueurs, tour et court de chaque match, davantage de tournois couverts.\n- MMA : drapeaux et photos des combattants, lieu, diffuseur, palmarès et résultat du combat.\n- Basket : classement NBA de retour, avec le différentiel de points.\n\nAméliorations\n- Football et basket : des scores et des matchs du jour plus fiables, avec les écussons des équipes.\n- Android TV / Fire TV : tout l'onglet Sport se parcourt à la télécommande — classements, sous-onglets, et depuis une ligne de match la touche Droite donne accès au rappel et aux chaînes qui le diffusent.",
-      "downloadURL": "https://mayaiptv.com/dl/ios/v1.69.0?src=sidestore",
-      "size": 30641610,
+      "version": "1.70.0",
+      "versionDate": "2026-12-06T00:46:26Z",
+      "versionDescription": "Maya IPTV 1.70.0\n\nNouveautés — iPhone et iPad\n- Image dans l'image : un nouveau bouton dans le lecteur, à côté d'AirPlay, ouvre la vidéo dans le lecteur d'Apple. Touchez son bouton vignette ou quittez l'app : la chaîne ou le film continue dans une petite fenêtre pendant que vous faites autre chose. En fermant la vignette puis en revenant dans l'app, la lecture reprend là où elle en était.\n\nCorrections — AirPlay\n- AirPlay fonctionne aussi en 4G/5G, sans Wi-Fi (l'écran restait noir).\n- Films MKV avec son Dolby (AC-3, E-AC-3) : l'image et le son arrivent bien (écran noir et silence auparavant).\n- Films MKV : la lecture reprend à l'endroit où vous en étiez, au lieu de repartir du début.\n- Certains films refusés par le fournisseur au passage en AirPlay se lancent désormais normalement.\n\nAndroid, Android TV, Windows et macOS : pas de changement visible dans cette version.",
+      "downloadURL": "https://mayaiptv.com/dl/ios/v1.70.0?src=sidestore",
+      "size": 30691922,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "1.70.0",
+          "date": "2026-12-06T00:46:26Z",
+          "localizedDescription": "Maya IPTV 1.70.0\n\nNouveautés — iPhone et iPad\n- Image dans l'image : un nouveau bouton dans le lecteur, à côté d'AirPlay, ouvre la vidéo dans le lecteur d'Apple. Touchez son bouton vignette ou quittez l'app : la chaîne ou le film continue dans une petite fenêtre pendant que vous faites autre chose. En fermant la vignette puis en revenant dans l'app, la lecture reprend là où elle en était.\n\nCorrections — AirPlay\n- AirPlay fonctionne aussi en 4G/5G, sans Wi-Fi (l'écran restait noir).\n- Films MKV avec son Dolby (AC-3, E-AC-3) : l'image et le son arrivent bien (écran noir et silence auparavant).\n- Films MKV : la lecture reprend à l'endroit où vous en étiez, au lieu de repartir du début.\n- Certains films refusés par le fournisseur au passage en AirPlay se lancent désormais normalement.\n\nAndroid, Android TV, Windows et macOS : pas de changement visible dans cette version.",
+          "downloadURL": "https://mayaiptv.com/dl/ios/v1.70.0?src=sidestore",
+          "size": 30691922,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.69.0",
           "date": "2026-12-04T06:45:07Z",
@@ -94,14 +102,6 @@
           "localizedDescription": "Correctifs 1.65.2\n\nStabilité\n- Fire TV, Freebox et autres box Android 32 bits : l'application ne plante plus au démarrage de la première lecture. Sur ces appareils, la synchronisation automatique des sous-titres s'appuie désormais sur le détecteur de parole léger.\n\nLecture\n- « Continuer » : reprendre un épisode depuis l'accueil ne renvoie plus « accès refusé par le fournisseur (401) » ; la lecture démarre comme depuis la fiche de la série.\n\nInterface\n- L'alerte d'expiration d'abonnement se referme d'elle-même après dix secondes, au lieu de rester affichée et de masquer les commandes du lecteur.",
           "downloadURL": "https://mayaiptv.com/dl/ios/v1.65.2?src=sidestore",
           "size": 30525537,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.65.1",
-          "date": "2026-10-08T08:14:37Z",
-          "localizedDescription": "Maya IPTV 1.65.1 — correctif du plantage au lancement sur Android TV\n\n- Corrige le plantage au démarrage de la 1.65.0 sur certaines box et TV Android 32 bits (Freebox, TV Android 11, Fire TV Stick) : le détecteur de parole des sous-titres provoquait une erreur dans la bibliothèque native au moment de son chargement. Il est désormais chargé uniquement au premier besoin, depuis un fichier, et se désactive de lui-même si l'appareil ne le supporte pas (le détecteur de base prend alors le relais).\n- Alerte d'expiration : un abonnement « illimité » n'est plus annoncé comme expiré (certains portails renvoient une date vide), et le nombre de jours restants s'affiche correctement dans la bannière. Sur TV, l'alerte reste une bannière à l'ouverture, sans notification programmée.\n- Rien d'autre ne change par rapport à la 1.65.0.",
-          "downloadURL": "https://mayaiptv.com/dl/ios/v1.65.1?src=sidestore",
-          "size": 30526183,
           "minOSVersion": "15.0"
         }
       ],
