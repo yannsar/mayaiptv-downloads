@@ -20,6 +20,27 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.70.0",
+          "buildVersion": "8176",
+          "date": "2026-12-08T00:15:38Z",
+          "localizedDescription": "Maya IPTV 1.70.0\n\nNouveautés — iPhone et iPad\n- Image dans l'image : un nouveau bouton dans le lecteur, à côté d'AirPlay, ouvre la vidéo dans le lecteur d'Apple. Touchez son bouton vignette ou quittez l'app : la chaîne ou le film continue dans une petite fenêtre pendant que vous faites autre chose. En fermant la vignette puis en revenant dans l'app, la lecture reprend là où elle en était.\n\nCorrections — AirPlay\n- AirPlay fonctionne aussi en 4G/5G, sans Wi-Fi (l'écran restait noir).\n- Films MKV avec son Dolby (AC-3, E-AC-3) : l'image et le son arrivent bien (écran noir et silence auparavant).\n- Films MKV : la lecture reprend à l'endroit où vous en étiez, au lieu de repartir du début.\n- Certains films refusés par le fournisseur au passage en AirPlay se lancent désormais normalement.\n\nAndroid, Android TV, Windows et macOS : pas de changement visible dans cette version.",
+          "downloadURL": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.70.0/manifest.json",
+          "assetURLs": {
+            "manifest": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.70.0/manifest.json",
+            "signature": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.70.0/signature",
+            "13da528c-40f6-31c2-98f0-b29f4b4a7076": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.70.0/13da528c-40f6-31c2-98f0-b29f4b4a7076.ipa",
+            "277be380-8f9a-3d24-86fa-ad03db0d4454": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.70.0/277be380-8f9a-3d24-86fa-ad03db0d4454.ipa",
+            "3cc0572e-a29f-32c1-a472-5050b66f9303": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.70.0/3cc0572e-a29f-32c1-a472-5050b66f9303.ipa",
+            "48a8b21c-a389-3be8-b504-c5a025ed1071": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.70.0/48a8b21c-a389-3be8-b504-c5a025ed1071.ipa",
+            "9cbc68d5-3594-3624-9676-b20fc084285f": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.70.0/9cbc68d5-3594-3624-9676-b20fc084285f.ipa",
+            "a7d17eb2-2da5-3821-8744-c510ee64fa39": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.70.0/a7d17eb2-2da5-3821-8744-c510ee64fa39.ipa",
+            "b81c7253-befa-3371-a3a0-40aa1d230f9e": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.70.0/b81c7253-befa-3371-a3a0-40aa1d230f9e.ipa",
+            "dae84f22-a4ca-3884-9a88-aae6480dce4f": "https://github.com/yannsar/mayaiptv-downloads/releases/download/v1.70.0/dae84f22-a4ca-3884-9a88-aae6480dce4f.ipa"
+          },
+          "size": 28399665,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "1.69.0",
           "buildVersion": "8175",
           "date": "2026-12-05T21:12:12Z",
