@@ -17,13 +17,21 @@
       "tintColor": "#7C6FF0",
       "category": "entertainment",
       "screenshots": [],
-      "version": "1.71.0",
-      "versionDate": "2026-12-29T10:51:17Z",
-      "versionDescription": "Maya IPTV 1.71.0\n\nChaînes en direct plus stables — Android, Android TV et Fire TV\n- Fini les gels à répétition : chez certains fournisseurs, la chaîne se figeait quelques secondes toutes les deux minutes environ, avec le curseur de chargement. L'app prépare désormais la suite du flux à l'avance et l'image ne s'arrête plus.\n- Fini le faux « accès refusé » en pleine lecture : quand le fournisseur refusait brièvement la reprise d'une chaîne qui jouait, l'app affichait une erreur et il fallait relancer la chaîne. Elle patiente maintenant quelques secondes et reprend toute seule.\n- Bascule automatique sur le format HLS : si le flux d'une source continue de se couper, l'app passe cette source sur un format plus stable et s'en souvient pour les chaînes suivantes.\n\nNouveau réglage — toutes les plateformes\n- « Format des chaînes en direct » (Paramètres, section Lecteur vidéo) : Automatique, TS ou HLS. Automatique convient dans presque tous les cas ; TS démarre plus vite, HLS tient mieux sur un réseau fragile, avec un peu plus de retard sur le direct. Ce réglage concerne les connexions Xtream.\n\niPhone, iPad, Windows et macOS : pas d'autre changement dans cette version.",
-      "downloadURL": "https://mayaiptv.com/dl/ios/v1.71.0?src=sidestore",
-      "size": 30695180,
+      "version": "1.71.1",
+      "versionDate": "2026-12-29T14:41:40Z",
+      "versionDescription": "Maya IPTV 1.71.1\n\nCorrection — Android, Android TV et Fire TV\n- Chaînes en direct : avec certaines sources, la bascule automatique en HLS arrivée en 1.71.0 provoquait un gel de quelques secondes toutes les minutes environ. L'app surveille désormais ce format pendant toute la lecture : s'il gèle, la source repasse d'elle-même sur le format TS, qui joue sans interruption, et s'en souvient pour les chaînes suivantes.\n\nSi vous aviez réglé « Format des chaînes en direct » sur TS pour contourner le problème, vous pouvez revenir sur Automatique.\n\niPhone, iPad, Windows et macOS : pas de changement visible dans cette version.",
+      "downloadURL": "https://mayaiptv.com/dl/ios/v1.71.1?src=sidestore",
+      "size": 30694992,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "1.71.1",
+          "date": "2026-12-29T14:41:40Z",
+          "localizedDescription": "Maya IPTV 1.71.1\n\nCorrection — Android, Android TV et Fire TV\n- Chaînes en direct : avec certaines sources, la bascule automatique en HLS arrivée en 1.71.0 provoquait un gel de quelques secondes toutes les minutes environ. L'app surveille désormais ce format pendant toute la lecture : s'il gèle, la source repasse d'elle-même sur le format TS, qui joue sans interruption, et s'en souvient pour les chaînes suivantes.\n\nSi vous aviez réglé « Format des chaînes en direct » sur TS pour contourner le problème, vous pouvez revenir sur Automatique.\n\niPhone, iPad, Windows et macOS : pas de changement visible dans cette version.",
+          "downloadURL": "https://mayaiptv.com/dl/ios/v1.71.1?src=sidestore",
+          "size": 30694992,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.71.0",
           "date": "2026-12-29T10:51:17Z",
@@ -94,14 +102,6 @@
           "localizedDescription": "Correctifs de la recherche vocale\n\nmacOS\n- Appuyer sur le micro de la recherche ne fait plus planter l'application : macOS demande désormais l'accès au micro et à la reconnaissance vocale, puis la dictée remplit le champ.\n\nFire TV\n- La mise à jour Fire OS 8.1.8.5 d'Amazon a retiré la reconnaissance vocale pour les applications tierces. L'appui sur le micro affiche maintenant un message qui l'explique, au lieu de faire disparaître le bouton sans un mot.\n\nRecherche\n- La recherche IA retrouve un titre de votre catalogue même quand votre fournisseur l'écrit avec une ponctuation différente (apostrophe, tiret, espace).",
           "downloadURL": "https://mayaiptv.com/dl/ios/v1.65.4?src=sidestore",
           "size": 30527314,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.65.3",
-          "date": "2026-10-11T14:14:05Z",
-          "localizedDescription": "Correctifs 1.65.3\n\nSécurité\n- Diffusion Chromecast : le relais que l'application ouvre sur le téléphone pendant un cast n'est plus accessible aux autres appareils du réseau Wi-Fi. Seule la session de cast en cours peut l'utiliser, et les identifiants de votre fournisseur ne sont transmis qu'à son serveur, jamais aux serveurs tiers qui hébergent les segments vidéo.\n- Les identifiants de fournisseur n'apparaissent plus dans les journaux techniques du service.\n\nAndroid TV\n- Catégories visibles : le champ de filtre ne bloque plus la télécommande après la saisie. Retour, Haut et Bas permettent d'en sortir, et Bas depuis les onglets y mène directement.\n\nWindows\n- Lecteur externe VLC : les chaînes d'une playlist M3U qui exigent un Referer se lisent désormais dans VLC, y compris quand VLC est déjà ouvert.",
-          "downloadURL": "https://mayaiptv.com/dl/ios/v1.65.3?src=sidestore",
-          "size": 30528200,
           "minOSVersion": "15.0"
         }
       ],
