@@ -17,13 +17,21 @@
       "tintColor": "#7C6FF0",
       "category": "entertainment",
       "screenshots": [],
-      "version": "1.70.0",
-      "versionDate": "2026-12-06T00:46:26Z",
-      "versionDescription": "Maya IPTV 1.70.0\n\nNouveautés — iPhone et iPad\n- Image dans l'image : un nouveau bouton dans le lecteur, à côté d'AirPlay, ouvre la vidéo dans le lecteur d'Apple. Touchez son bouton vignette ou quittez l'app : la chaîne ou le film continue dans une petite fenêtre pendant que vous faites autre chose. En fermant la vignette puis en revenant dans l'app, la lecture reprend là où elle en était.\n\nCorrections — AirPlay\n- AirPlay fonctionne aussi en 4G/5G, sans Wi-Fi (l'écran restait noir).\n- Films MKV avec son Dolby (AC-3, E-AC-3) : l'image et le son arrivent bien (écran noir et silence auparavant).\n- Films MKV : la lecture reprend à l'endroit où vous en étiez, au lieu de repartir du début.\n- Certains films refusés par le fournisseur au passage en AirPlay se lancent désormais normalement.\n\nAndroid, Android TV, Windows et macOS : pas de changement visible dans cette version.",
-      "downloadURL": "https://mayaiptv.com/dl/ios/v1.70.0?src=sidestore",
-      "size": 30691922,
+      "version": "1.71.0",
+      "versionDate": "2026-12-29T10:51:17Z",
+      "versionDescription": "Maya IPTV 1.71.0\n\nChaînes en direct plus stables — Android, Android TV et Fire TV\n- Fini les gels à répétition : chez certains fournisseurs, la chaîne se figeait quelques secondes toutes les deux minutes environ, avec le curseur de chargement. L'app prépare désormais la suite du flux à l'avance et l'image ne s'arrête plus.\n- Fini le faux « accès refusé » en pleine lecture : quand le fournisseur refusait brièvement la reprise d'une chaîne qui jouait, l'app affichait une erreur et il fallait relancer la chaîne. Elle patiente maintenant quelques secondes et reprend toute seule.\n- Bascule automatique sur le format HLS : si le flux d'une source continue de se couper, l'app passe cette source sur un format plus stable et s'en souvient pour les chaînes suivantes.\n\nNouveau réglage — toutes les plateformes\n- « Format des chaînes en direct » (Paramètres, section Lecteur vidéo) : Automatique, TS ou HLS. Automatique convient dans presque tous les cas ; TS démarre plus vite, HLS tient mieux sur un réseau fragile, avec un peu plus de retard sur le direct. Ce réglage concerne les connexions Xtream.\n\niPhone, iPad, Windows et macOS : pas d'autre changement dans cette version.",
+      "downloadURL": "https://mayaiptv.com/dl/ios/v1.71.0?src=sidestore",
+      "size": 30695180,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "1.71.0",
+          "date": "2026-12-29T10:51:17Z",
+          "localizedDescription": "Maya IPTV 1.71.0\n\nChaînes en direct plus stables — Android, Android TV et Fire TV\n- Fini les gels à répétition : chez certains fournisseurs, la chaîne se figeait quelques secondes toutes les deux minutes environ, avec le curseur de chargement. L'app prépare désormais la suite du flux à l'avance et l'image ne s'arrête plus.\n- Fini le faux « accès refusé » en pleine lecture : quand le fournisseur refusait brièvement la reprise d'une chaîne qui jouait, l'app affichait une erreur et il fallait relancer la chaîne. Elle patiente maintenant quelques secondes et reprend toute seule.\n- Bascule automatique sur le format HLS : si le flux d'une source continue de se couper, l'app passe cette source sur un format plus stable et s'en souvient pour les chaînes suivantes.\n\nNouveau réglage — toutes les plateformes\n- « Format des chaînes en direct » (Paramètres, section Lecteur vidéo) : Automatique, TS ou HLS. Automatique convient dans presque tous les cas ; TS démarre plus vite, HLS tient mieux sur un réseau fragile, avec un peu plus de retard sur le direct. Ce réglage concerne les connexions Xtream.\n\niPhone, iPad, Windows et macOS : pas d'autre changement dans cette version.",
+          "downloadURL": "https://mayaiptv.com/dl/ios/v1.71.0?src=sidestore",
+          "size": 30695180,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.70.0",
           "date": "2026-12-06T00:46:26Z",
@@ -94,14 +102,6 @@
           "localizedDescription": "Correctifs 1.65.3\n\nSécurité\n- Diffusion Chromecast : le relais que l'application ouvre sur le téléphone pendant un cast n'est plus accessible aux autres appareils du réseau Wi-Fi. Seule la session de cast en cours peut l'utiliser, et les identifiants de votre fournisseur ne sont transmis qu'à son serveur, jamais aux serveurs tiers qui hébergent les segments vidéo.\n- Les identifiants de fournisseur n'apparaissent plus dans les journaux techniques du service.\n\nAndroid TV\n- Catégories visibles : le champ de filtre ne bloque plus la télécommande après la saisie. Retour, Haut et Bas permettent d'en sortir, et Bas depuis les onglets y mène directement.\n\nWindows\n- Lecteur externe VLC : les chaînes d'une playlist M3U qui exigent un Referer se lisent désormais dans VLC, y compris quand VLC est déjà ouvert.",
           "downloadURL": "https://mayaiptv.com/dl/ios/v1.65.3?src=sidestore",
           "size": 30528200,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.65.2",
-          "date": "2026-10-09T14:28:16Z",
-          "localizedDescription": "Correctifs 1.65.2\n\nStabilité\n- Fire TV, Freebox et autres box Android 32 bits : l'application ne plante plus au démarrage de la première lecture. Sur ces appareils, la synchronisation automatique des sous-titres s'appuie désormais sur le détecteur de parole léger.\n\nLecture\n- « Continuer » : reprendre un épisode depuis l'accueil ne renvoie plus « accès refusé par le fournisseur (401) » ; la lecture démarre comme depuis la fiche de la série.\n\nInterface\n- L'alerte d'expiration d'abonnement se referme d'elle-même après dix secondes, au lieu de rester affichée et de masquer les commandes du lecteur.",
-          "downloadURL": "https://mayaiptv.com/dl/ios/v1.65.2?src=sidestore",
-          "size": 30525537,
           "minOSVersion": "15.0"
         }
       ],
