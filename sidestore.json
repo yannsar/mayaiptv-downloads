@@ -17,13 +17,21 @@
       "tintColor": "#7C6FF0",
       "category": "entertainment",
       "screenshots": [],
-      "version": "1.71.1",
-      "versionDate": "2026-12-29T14:41:40Z",
-      "versionDescription": "Maya IPTV 1.71.1\n\nCorrection — Android, Android TV et Fire TV\n- Chaînes en direct : avec certaines sources, la bascule automatique en HLS arrivée en 1.71.0 provoquait un gel de quelques secondes toutes les minutes environ. L'app surveille désormais ce format pendant toute la lecture : s'il gèle, la source repasse d'elle-même sur le format TS, qui joue sans interruption, et s'en souvient pour les chaînes suivantes.\n\nSi vous aviez réglé « Format des chaînes en direct » sur TS pour contourner le problème, vous pouvez revenir sur Automatique.\n\niPhone, iPad, Windows et macOS : pas de changement visible dans cette version.",
-      "downloadURL": "https://mayaiptv.com/dl/ios/v1.71.1?src=sidestore",
-      "size": 30694992,
+      "version": "1.71.2",
+      "versionDate": "2026-12-31T13:11:50Z",
+      "versionDescription": "Maya IPTV 1.71.2\n\nChaînes en direct : fini les images déjà vues après une coupure\n\nCertains fournisseurs ferment le flux d'une chaîne toutes les quelques minutes. L'app se reconnectait déjà toute seule, mais le fournisseur renvoyait alors les dernières secondes déjà diffusées, et on les revoyait à l'écran.\n\n- Android et Android TV : à la reconnexion, l'app écarte ce qui a déjà été vu et reprend exactement là où l'image s'était arrêtée. La coupure ne se voit plus.\n- Windows et macOS : même principe. La chaîne n'est plus rechargée à chaque coupure, ce qui supprime le bref arrêt, le retour en arrière et les carrés de pixels qui l'accompagnaient. Quand le fournisseur change complètement de flux, l'app revient à l'ancien comportement.\n- Cela concerne les chaînes en direct des connexions Xtream et des playlists M3U.\n\nCorrections\n\n- Android : après un incident sur une chaîne en direct, l'écran pouvait rester sur « Chargement… » alors que le son était revenu. L'image revient maintenant avec lui.\n- Windows et macOS : un message « erreur de décodage audio » pouvait s'afficher à tort lors d'une coupure du fournisseur.",
+      "downloadURL": "https://mayaiptv.com/dl/ios/v1.71.2?src=sidestore",
+      "size": 30717364,
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "1.71.2",
+          "date": "2026-12-31T13:11:50Z",
+          "localizedDescription": "Maya IPTV 1.71.2\n\nChaînes en direct : fini les images déjà vues après une coupure\n\nCertains fournisseurs ferment le flux d'une chaîne toutes les quelques minutes. L'app se reconnectait déjà toute seule, mais le fournisseur renvoyait alors les dernières secondes déjà diffusées, et on les revoyait à l'écran.\n\n- Android et Android TV : à la reconnexion, l'app écarte ce qui a déjà été vu et reprend exactement là où l'image s'était arrêtée. La coupure ne se voit plus.\n- Windows et macOS : même principe. La chaîne n'est plus rechargée à chaque coupure, ce qui supprime le bref arrêt, le retour en arrière et les carrés de pixels qui l'accompagnaient. Quand le fournisseur change complètement de flux, l'app revient à l'ancien comportement.\n- Cela concerne les chaînes en direct des connexions Xtream et des playlists M3U.\n\nCorrections\n\n- Android : après un incident sur une chaîne en direct, l'écran pouvait rester sur « Chargement… » alors que le son était revenu. L'image revient maintenant avec lui.\n- Windows et macOS : un message « erreur de décodage audio » pouvait s'afficher à tort lors d'une coupure du fournisseur.",
+          "downloadURL": "https://mayaiptv.com/dl/ios/v1.71.2?src=sidestore",
+          "size": 30717364,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.71.1",
           "date": "2026-12-29T14:41:40Z",
@@ -94,14 +102,6 @@
           "localizedDescription": "Maya IPTV 1.65.5\n\nRecherche\n- Les films, séries et chaînes adultes n'apparaissent plus dans les résultats de recherche, classique comme intelligente, même lorsqu'un code parental est renseigné : ils restent accessibles depuis leur catégorie dans les onglets.\n- Les éléments d'une catégorie masquée dans « Catégories visibles » ne ressortent plus dans la recherche.\n\nContrôle parental\n- Stalker : un code parental différent de celui du portail ne vide plus les catégories de chaînes ; seules les chaînes censurées restent retenues.\n- Mode Direct (Xtream) : la liste « Tous » et la recherche ne laissent plus passer de film adulte quand le panel ne le signale pas lui-même.",
           "downloadURL": "https://mayaiptv.com/dl/ios/v1.65.5?src=sidestore",
           "size": 30533403,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.65.4",
-          "date": "2026-10-30T19:41:30Z",
-          "localizedDescription": "Correctifs de la recherche vocale\n\nmacOS\n- Appuyer sur le micro de la recherche ne fait plus planter l'application : macOS demande désormais l'accès au micro et à la reconnaissance vocale, puis la dictée remplit le champ.\n\nFire TV\n- La mise à jour Fire OS 8.1.8.5 d'Amazon a retiré la reconnaissance vocale pour les applications tierces. L'appui sur le micro affiche maintenant un message qui l'explique, au lieu de faire disparaître le bouton sans un mot.\n\nRecherche\n- La recherche IA retrouve un titre de votre catalogue même quand votre fournisseur l'écrit avec une ponctuation différente (apostrophe, tiret, espace).",
-          "downloadURL": "https://mayaiptv.com/dl/ios/v1.65.4?src=sidestore",
-          "size": 30527314,
           "minOSVersion": "15.0"
         }
       ],
